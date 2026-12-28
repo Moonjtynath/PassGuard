@@ -1,79 +1,99 @@
-# PassGuard – Password Strength Checker
+PassGuard – Password Strength Checker
 
-## About the Project
+About the Project
 
-PassGuard is a beginner-friendly Python command-line application that evaluates password strength based on length and character variety.
+PassGuard is a Python-based command-line tool that checks how strong a password is.
 
-It analyses a password and assigns a score to help users understand how strong their passwords are and how they can improve them.
+It checks the password's length and the types of characters it contains. Based on these checks, it gives a score and suggests ways to make the password stronger.
 
-## Features
+Features
 
-- Checks password length.
-- Detects uppercase letters.
-- Detects lowercase letters.
-- Detects numerical digits.
-- Detects special characters.
-- Calculates a password strength score out of 5.
-- Classifies passwords as Weak, Medium or Strong.
-- Provides suggestions to improve password strength.
-- Uses Python's getpass module to hide password input.
+Checks password length.
 
-## Technologies Used
+Detects uppercase and lowercase letters.
 
-- Python
-- getpass module
-- string module
+Checks for numbers and special characters.
 
-## Scoring System
+Calculates a password score out of 5.
 
-| Requirement | Points |
-|---|---|
-| Minimum 10 characters | 1 |
-| Uppercase letter | 1 |
-| Lowercase letter | 1 |
-| Digit | 1 |
-| Special character | 1 |
+Classifies passwords as Weak, Medium or Strong.
 
-### Password Classification
+Provides suggestions to improve password strength.
 
-- 0–2: Weak
-- 3: Medium
-- 4–5: Strong
+Uses the getpass module to hide the password while typing.
 
-## How to Run
+Technologies Used
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Activate the Python virtual environment.
-4. Run the following command:
+Python
 
-```bash
+getpass module
+
+string module
+
+Scoring System
+
+Each requirement gives 1 point.
+
+Requirement
+
+Points
+
+At least 10 characters
+
+1
+
+Uppercase letter
+
+1
+
+Lowercase letter
+
+1
+
+At least one digit
+
+1
+
+At least one special character
+
+1
+
+Total
+
+5
+
+Password Classification
+
+0–2 points: Weak
+
+3 points: Medium
+
+4–5 points: Strong
+
+How to Run
+
+Download or clone the repository.
+
+Open the project folder in VS Code.
+
+Activate the Python virtual environment.
+
+Run the following command in the terminal:
+
 python passguard.py
-```
 
-5. Enter a sample password when prompted.
+Enter a sample password to check its strength.
 
-## Project Structure
+Legal and Ethical Disclaimer
 
-```text
-PassGuard/
-│
-├── passguard.py
-├── README.md
-├── .gitignore
-└── venv/
-```
+PassGuard is developed for learning and educational purposes.
 
-## Legal and Ethical Disclaimer
+It runs locally on your computer and checks only the password entered by the user.
 
-PassGuard is a local password-strength checking tool developed for educational purposes.
+Do not test passwords belonging to other people or systems without their permission. Accessing or testing systems without proper authorization may be illegal.
 
-This project only evaluates passwords entered locally by the user. Never use this tool to test passwords belonging to other individuals or systems without explicit permission.
+PassGuard does not store, transmit or display the entered password.
 
-Scanning, accessing or attacking systems without ownership or proper authorization may be illegal.
-
-The program does not store, transmit or print the password entered by the user.
-
-## Author
+Author
 
 Developed as part of a Cybersecurity Internship Project.
